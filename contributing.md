@@ -12,6 +12,6 @@ Standards
 
 The following is a list of standards that should be adhered to when contributing to Vlad.
 
-[Name Convention](https://bitbucket.org/philipnorton42/vlad/wiki/Ansible%20Name%20Convention)
+[Name Convention](Ansible%20Name%20Convention)
 
-[Task Order Of Options Convention](https://bitbucket.org/philipnorton42/vlad/wiki/Task%20Order%20Of%20Options%20Convention)
+[Task Order Of Options Convention](Task%20Order%20Of%20Options%20Convention)
