@@ -1,6 +1,26 @@
 Changelog
 =========
 
+Version 0.9.0
+-------------
+- Updated repository links and documentation to point at github.
+- Updated the version of apachesolr and search_api_solr modules that were being downloaded to the latest.
+- Added the VersionControl_Git package as part of the phing install, also forced pear to download stable releases.
+- Added a clause to prevent the http_port and the varnish_http_port from being the same (if both items are installed).
+- Added clause to site.yml file to allow varnish to be removed if it's been previously installed.
+- Updated the Vagrantfile to use a Vagrant Share box image rather than a box_url.
+- Added licence.txt document.
+- Added option to allow either NFS or rsync to be used.
+- Updated the pimpmylog role to use a2ensite when creating the logs site.
+- Updated apache task to disable the default apache site.
+- Updated the hosts test to test for the existence of the sites internally, rather than potentially relying on a broken hosts file.
+- Added lazy loading of different settings files.
+- Several changes to improve the idempotency of tasks.
+- Switched to rbenv for Ruby management (from RVM).
+- Updated Mailcatcher to use rbenv when installing and running.
+- Update of formatting and information on default index.php file.
+- Numerous minor bug fixes, formatting issues and standards updates.
+
 Version 0.8.6
 -------------
 - Fix for Issue #74. Duplicate parameters in MySQL role causing errors.
