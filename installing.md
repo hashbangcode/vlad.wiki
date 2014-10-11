@@ -14,6 +14,12 @@ Ansible doesn't currently run on Windows so Vlad will only work on Linux or OSX 
 
 To install Ansible use the following commands:
 
+(Optional) First check prerequisite python packages are installed:
+
+    sudo pip install paramiko PyYAML jinja2 httplib2 markupsafe
+
+Then:
+
     sudo easy_install pip
     sudo pip install ansible
 
